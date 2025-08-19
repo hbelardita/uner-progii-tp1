@@ -4,8 +4,7 @@ print("Ejercicio 3")
 
 def numeros_impares_juntos(entrada):
     SEPARADOR = ","
-    def es_impar(x): return x % 2 != 0
-    return SEPARADOR.join(map(str, filter(es_impar, entrada)))
+    return SEPARADOR.join(map(str, filter(lambda x: x % 2 != 0, entrada)))
 
 
 print(numeros_impares_juntos([1, 2, 3, 4, 5, 6, 7, 8, 9]))
